@@ -1,130 +1,111 @@
-# WingSeek App Releases
+<p align="center">
+  <a href="https://github.com/reeswag/WingSeek-App-Releases/wiki">
+    <img src="https://raw.githubusercontent.com/wiki/reeswag/WingSeek-App-Releases/images/wingseek-logo.png" alt="WingSeek bat logo" width="104">
+  </a>
+</p>
 
-Official releases for WingSeek, an app for bat survey video review and annotation.
+<h1 align="center">WingSeek</h1>
 
-➡️ **Download latest release:** [GitHub Releases](https://github.com/reeswag/WingSeek-App-Releases/releases/latest)
+<p align="center">
+  <strong>AI-assisted video review for bat roost surveys</strong><br>
+  Free desktop app for Windows, macOS and Linux
+</p>
 
-➡️ **View All Releases:** [GitHub Releases](https://github.com/reeswag/WingSeek-App-Releases/releases)
+<p align="center">
+  <a href="https://github.com/reeswag/WingSeek-App-Releases/releases/latest"><img src="https://img.shields.io/badge/Download_latest_release-0D766E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download the latest release"></a>
+  <a href="https://github.com/reeswag/WingSeek-App-Releases/wiki"><img src="https://img.shields.io/badge/User_guide-244767?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Read the user guide"></a>
+</p>
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20826051-blue.svg)](https://doi.org/10.5281/zenodo.20826051)
+<p align="center">
+  <a href="https://github.com/reeswag/WingSeek-App-Releases/wiki/Installation">Installation</a> &nbsp;·&nbsp;
+  <a href="https://github.com/reeswag/WingSeek-App-Releases/releases">All releases</a> &nbsp;·&nbsp;
+  <a href="#best-practices">Best practices</a> &nbsp;·&nbsp;
+  <a href="#research-and-citation">Research and citation</a> &nbsp;·&nbsp;
+  <a href="#support-wingseek"><strong>♥ Support WingSeek</strong></a>
+</p>
 
-WingSeek is a desktop app for bat survey video review, combining:
-- Motion extraction
-- AI prediction
-- Event review and annotation
-- Clip generation/export
+WingSeek scans long survey recordings for movement and highlights likely bat activity. Review each candidate in the original footage, follow its flight path and export the evidence you need for your survey.
 
-## Getting Started
+<p align="center">
+  <a href="https://github.com/reeswag/WingSeek-App-Releases/wiki/Reviewing-Detections">
+    <img src="https://raw.githubusercontent.com/wiki/reeswag/WingSeek-App-Releases/images/review-window.png" width="960" alt="WingSeek Review with a selected event and a yellow flight path beneath the eaves">
+  </a>
+  <br>
+  <sub>Review a detection in context and follow its path across the recording.</sub>
+</p>
 
-### 📖 WingSeek Wiki – User Guide
+## Key features
 
-The **[WingSeek Wiki](../../wiki)** is the primary source of documentation, providing step-by-step instructions covering installation, configuration, analysis, event review and exporting results.
-
-**We recommend following the Wiki when setting up and using WingSeek**, as it contains the most up-to-date guidance.
-
-### ▶️ Video Demonstration
-The video below demonstrates installation and the main WingSeek workflow.
-
-The video is intended as a supplementary resource. Please refer to the Wiki for the latest instructions and guidance.
-
-**Click the image below to watch the demonstration on YouTube.**
-
-[![Watch the WingSeek demonstration](https://img.youtube.com/vi/BAMXDqNjo84/hqdefault.jpg)](https://youtu.be/BAMXDqNjo84)
-
+| Workflow | What you can do |
+| --- | --- |
+| [Analyse footage](https://github.com/reeswag/WingSeek-App-Releases/wiki/Running-Analysis) | Process single videos or batches and use AI to prioritise likely bat events. |
+| [Tune detection](https://github.com/reeswag/WingSeek-App-Releases/wiki/Motion-Tuner) | Adjust sensitivity, mask distracting movement and define watch zones. |
+| [Review events](https://github.com/reeswag/WingSeek-App-Releases/wiki/Review-Workflow) | Inspect flight paths, filter by location or confidence, and add labels and notes. |
+| [Export results](https://github.com/reeswag/WingSeek-App-Releases/wiki/Exporting-Results) | Save annotated clips, audio, image crops and CSV data. |
+| [Fine-tune the model](https://github.com/reeswag/WingSeek-App-Releases/wiki/Model-Fine-Tuning) | Adapt the classifier to your footage using manually checked examples. |
 
 ## Support WingSeek
 
-WingSeek is free to use. To support the project, please consider submitting clips to our database. These may be used to further improve the detection model. The upload link is available in the app.
+WingSeek is free to use. If it’s helped with your surveys, you can support the project in two ways.
 
-If WingSeek has been useful to you and you would like to support ongoing updates, maintenance, and improvements, you can leave an optional contribution here:
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>Share survey clips</h3>
+      <p>Confirmed bat flights and false positives both help improve the detection model.</p>
+      <a href="https://github.com/reeswag/WingSeek-App-Releases/wiki/Submitting-Data"><img src="https://img.shields.io/badge/Submit_survey_clips-0D766E?style=for-the-badge" alt="Submit survey clips"></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>Fund development</h3>
+      <p>Optional contributions help cover maintenance, bug fixes and new features.</p>
+      <a href="https://buymeacoffee.com/wingseek"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=222222" alt="Buy me a coffee"></a>
+    </td>
+  </tr>
+</table>
 
-➡️ [Support WingSeek](https://buymeacoffee.com/wingseek)
+## Best practices
 
-## Development Status
+### Capture clear footage
 
-WingSeek is developed and optimised primarily for **macOS**, with a particular focus on **Apple M-series hardware**. The macOS release remains the recommended option for the best-supported experience and simplest setup.
+The default motion settings were calibrated for near-infrared video. Thermal recordings may need different settings. Check a known flight in the [Motion Tuner](https://github.com/reeswag/WingSeek-App-Releases/wiki/Motion-Tuner) before processing a full survey.
 
-**Windows and Linux are supported as secondary platforms.** Both support **NVIDIA GPU acceleration** when using a GPU-enabled build with compatible hardware and drivers. CPU processing is also available.
+WingSeek uses the silhouette of the body and wings to recognise bats in flight. Aim for a shutter speed of 1/60 s or faster, ideally faster than 1/100 s, with enough light and contrast to distinguish the bat from the background.
 
-## V10 Features
+### Calibrate detection on your own recordings
 
-### Simpler Motion Tuning
+1. Gather clips of confirmed bat activity, including known emergence events and difficult lighting conditions.
+2. Check that motion detection captures the flights. Adjust sensitivity and masks if any tracks are missing.
+3. If finding as many bats as possible is your priority, try a minimum bat confidence of `0.4` as a starting point. Lower it to check for missed flights and compare the extra review time before settling on a threshold.
 
-The Motion Tuner now includes a **Basic** mode with ready-to-use profiles for:
+Review candidate events manually. A recording with no high-confidence detections can still contain bats.
 
-- High sensitivity
-- Medium sensitivity
-- Low sensitivity
-- Thermal footage
+### Store and back up your survey
 
-Advanced settings remain available for more detailed tuning, and custom profiles can be saved for repeated use.
+WingSeek leaves the original videos unchanged. Back them up before analysis and retain them alongside exported clips. You’ll need the originals to replay events in Review.
 
-### Find Similar Events
+- Choose a fast output drive with enough free space for the image crops and detection data.
+- Prefer APFS on macOS, NTFS on Windows or ext4 on Linux. Avoid exFAT for active analysis where possible.
+- Enable **Archive outputs** on Home to group crops into `.tar` archives for faster copying and backup.
 
-The Review UI uses AI-generated embeddings to identify events with similar motion patterns within the selected video. This can help quickly review recurring likely false positives, or locate multiple emergence events associated with the same feature.
+### Report a problem
 
-1. Open the Review UI and select an event row.
-2. Set the similarity threshold if required. Higher values return fewer, more closely matched events. The default is `0.80`.
-3. Select **Find similar**.
-4. Review the returned events and apply labels manually as appropriate.
+In the packaged app, open **Preferences → Run full app diagnostic tests**. When the tests finish, choose **Export Log** and check the file for private paths or survey details before sharing it with your report. See [Updates and diagnostics](https://github.com/reeswag/WingSeek-App-Releases/wiki/Updates-and-Diagnostics).
 
-### Fine-Tune the Bat Classifier
+## Research and citation
 
-The new **Training** tab allows you to fine-tune the WingSeek classifier using your own labelled crop data.
+If you use WingSeek in your research, please cite the original paper.
 
-Use the **Export** button in the Review UI to export labelled object crops. Select **Export crops**, choose the labels to include, and export them into a directory structured as:
+> Rees, W. A. G., Razgour, O., & Simmons, B. I. (2026). [Scaling bat roost surveys: Automated event screening in near-infrared video](https://doi.org/10.1016/j.ecoinf.2026.104179). *Ecological Informatics, 100*, 104179.
 
-```text
-crops/
-  bat/
-  other/
-```
+[![Paper DOI 10.1016/j.ecoinf.2026.104179](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.ecoinf.2026.104179-244767)](https://doi.org/10.1016/j.ecoinf.2026.104179)
 
-Use bat for verified bat detections and other for false positives or non-bat objects. Including representative false positives helps adapt the classifier to your camera setup and survey conditions.
+[Explore the original code used in the paper →](https://github.com/reeswag/wingseek)
 
-Fine-tuning produces one WingSeek-compatible four-class model. Validate the resulting model on independent clips before operational use. Do not use the training data to assess model performance.
-
-### Improved Export and Review
-- Export selected clips with or without annotations.
-- Export WAV audio alongside clips.
-- Export labelled object crops for use in fine-tuning.
-- Search for visually similar events from the Review UI.
-- Improved overlays, trails, custom labels, keyboard shortcuts, and missing-video recovery.
-
-## Best Practices
-
-### Calibration of Settings
-
-Default motion detection settings have been calibrated for use with near-infrared video. Use on thermal imagery may require additional calibration.
-
-The AI classifier relies on visual cues to classify events. Specifically, bats are identified from their silhouette in flight, including the body and wings. Please consider the quality of your data before using this tool. Best practice includes using a minimum shutter speed of `1/60`, ideally above `1/100`, and ensuring sufficient lighting and contrast between the bat and the background.
-
-The AI classifier should be used conservatively. For recall-focused use, we recommend `0.4` as a starting point for the bat confidence threshold. However, as best practice, this threshold should be calibrated using your own data:
-
-1. Compile a directory containing clips of known emergence or bat-present events.
-2. Run the analysis on this directory and calibrate the motion and AI confidence thresholds accordingly.
-
-### General Usage
-
-WingSeek is non-destructive and does not modify the original input videos. However, we strongly recommend backing up all original survey videos prior to analysis.
-
-WingSeek analyses input videos for motion and saves moving objects as small crops within the output directory.
-
-It is important that the output directory:
-
-1. Has sufficient free space.
-2. Is on a sufficiently fast drive, so file writing does not cause slowdown.
-3. Is not formatted as exFAT. Please use:
-   - macOS: APFS
-   - Windows: NTFS
-   - Linux: ext4
-
-Please select **Archive Outputs** from the main UI if you want to back up the output folder. This archives outputs into a `.tar` file for faster copying.
-
-When analysis is complete and the Review UI has been used to generate clips, please ensure that the original videos are backed up alongside any clips containing bats.
-
-### Feedback
-
-The **Preferences** tab includes **Run Packaged App Tests**, which checks the core functions of the app and benchmarks performance.
-
-When complete, WingSeek creates a shareable diagnostics log containing test results. Please use **Export Log** to save and share this log when reporting an issue or providing feedback on performance.
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=nrwT7HKp-6Y">
+    <img src="https://i.ytimg.com/vi/nrwT7HKp-6Y/hqdefault.jpg" width="480" alt="Watch William Rees explain the research behind WingSeek">
+  </a>
+  <br>
+  <a href="https://www.youtube.com/watch?v=nrwT7HKp-6Y">▶ Scaling Bat Roost Surveys – AI-Assisted Video Review</a>
+  <br>
+</p>
