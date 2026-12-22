@@ -27,11 +27,12 @@
 WingSeek scans long survey recordings for movement and highlights likely bat activity. Review each candidate in the original footage, follow its flight path and export the evidence you need for your survey.
 
 <p align="center">
-  <a href="https://github.com/reeswag/WingSeek-App-Releases/wiki/Reviewing-Detections">
-    <img src="https://raw.githubusercontent.com/wiki/reeswag/WingSeek-App-Releases/images/review-window.png" width="960" alt="WingSeek Review with a selected event and a yellow flight path beneath the eaves">
+  <a href="https://www.youtube.com/watch?v=3SBBzXNYl2M">
+    <img src="https://i.ytimg.com/vi/3SBBzXNYl2M/hqdefault.jpg" width="480" alt="Watch WingSeek Demo">
   </a>
   <br>
-  <sub>Review a detection in context and follow its path across the recording.</sub>
+  <a href="https://www.youtube.com/watch?v=3SBBzXNYl2M">▶ WingSeek Demo</a>
+  <br>
 </p>
 
 ## Key features
